@@ -16,6 +16,9 @@ struct ContentView: View {
                 .aspectRatio(contentMode: .fit)
                 .padding(.all, 20)
             Text("Hello, world!")
+                .colorScheme(<#T##colorScheme: ColorScheme##ColorScheme#>)
+                .bold()
+                .fontWeight(.heavy)
         }
         .padding()
     }
